@@ -145,6 +145,7 @@
 - [NOALBS](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching) - Automatically switch scenes based on stream bitrate to handle connection issues.
 - [NohBoard](https://github.com/ThoNohT/NohBoard) - Standalone keyboard visualization tool as an alternative to Input Overlay plugin.
 - [TikTok Stream Key Generator](https://github.com/Loukious/TikTokStreamKeyGenerator) - Direct TikTok stream key generation for OBS.
+- [TJCap](https://github.com/joey971018yt/TJCap-Vcam) - Free open-source wired USB virtual capture card for iOS and Android on Windows (DirectShow video and audio, no iTunes required, up to 3840p/120fps).
 
 ## Themes & Distributions
 
